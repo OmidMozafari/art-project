@@ -1,0 +1,146 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Raleway", sans-serif;
+    background-color: rgb(233, 231, 231);
+}
+#container{
+    display: flex;
+    flex-direction: column;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 100%;
+    height: 40px;
+    background-color: white;
+    color: black;
+    padding-top:24px ;
+    padding-left: 24px;
+   padding-right: 24px;
+   height: 100px;
+    
+
+}
+.header-texts{
+     font-weight: 400;
+     font-size: 24px;
+     color: black;
+     text-decoration: none; 
+     margin: 0;
+    padding: 10px 10px;
+    display: inline-block;
+}
+.header-texts:hover{
+    background-color: rgba(211, 211, 211, 0.89);
+}
+section{
+    display: flex;
+    flex-direction: row;
+}
+.left-half{
+    width: 683px;
+    height: 1078px;
+    border: 1px solid black;
+    margin: 0;
+    padding: 0;
+}
+.left-half-pics{
+    width: 683px;
+    display: block;
+}
+#streetart{
+    height: 309px;
+}
+#streetart2{
+    height: 367px;
+}
+#streetart3{
+     height: 426px;
+}
+.right-half{
+    width: 683px;
+}
+.right-half-pics{
+    width:683px ;
+    display: block;
+}
+#streetart4{
+    height: 367px;
+}
+#streetart5{
+    height: 733px;
+}
+#rest-container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: max-content;
+    text-align: center;
+    justify-content: center;
+}
+
+
+#rest-container>h1{
+    margin: 100px;
+    font-weight: 300;
+}
+#boy-image-container{
+    height: max-content;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#boy{
+    width: 300px;
+    height: 370px;
+}
+#longer-text{
+    width: 800px;;
+    font-size: 15px;
+    line-height: 1.5;
+    margin-top: 70px;
+    text-align: justify;
+}
+#red-text{
+    color: red;
+    font-size: 18px;
+    margin: 20px;
+
+}
+#input-container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding-bottom: 70px;
+}
+.labels{
+    font-weight: 600;
+}
+.inputs{
+    width: 815px;
+    height: 40px;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-bottom: 20px;
+    border: none;
+    background-color: white;
+}
+#input-container>button{
+    width:815px ;
+    height: 40px;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.596);
+}
+#input-container>button:hover{
+    color: black;
+    background-color: gray;
+    opacity: 0.7;
+}
+
